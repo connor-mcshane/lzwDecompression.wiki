@@ -1,9 +1,10 @@
-#  Welcome to the lzwDecompression wiki!
+# Welcome to the lzwDecompression wiki! 
+
 This was a project that I completed for an interview for a company. LZW is a universal lossless data compression algorithm created by Abraham Lempel, Jacob Ziv, and Terry Welch in 1984.
 
 LZW is used to compress byte codes by building up a dictionary of phrases or sequences of bytes(typically characters). The really cool thing about the algorithm is that it doesn't require any configuration information to be sent across for decompression. The algorithm is used to compress, GIF, TIFF, V.42bis, PDF, PS, ZIP files.
 
-### Compress
+### Compression Pseudocode
 ```
  1:  begin
  2:     create_empty_dictionary(D)
@@ -26,7 +27,7 @@ LZW is used to compress byte codes by building up a dictionary of phrases or seq
 19:      end
 20:  end
 ```
-### Decompression
+### Decompression Pseudocode
 ```
  1:  begin
  2:     tmp = ""
